@@ -1,0 +1,28 @@
+{
+  "best_model": "Linear Regression",
+  "metrics": [
+    {
+      "model": "Linear Regression",
+      "mse": 0.0191,
+      "r2": 0.9948
+    },
+    {
+      "model": "Decision Tree",
+      "mse": 0.0797,
+      "r2": 0.9784
+    },
+    {
+      "model": "Random Forest",
+      "mse": 0.194,
+      "r2": 0.9475
+    }
+  ],
+  "dataset_rows": 40,
+  "target_unit": "tons/hectare",
+  "features": [
+    "rainfall",
+    "temperature",
+    "soil",
+    "crop"
+  ]
+}
